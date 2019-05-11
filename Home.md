@@ -99,6 +99,10 @@ Podmínka zastavení :
 <img src="https://github.com/zokl/henhouse-door-opener/blob/master/Documentation/kurnik_schema.jpg" width="80%">
 <img src="https://github.com/zokl/henhouse-door-opener/blob/master/Documentation/kurnik_mcu_vyvody.jpg" width="80%">
 
+# Ukázka fyzického provedení
+
+TODO
+
 # Užitečné odkazy
 
 * Arduino a fotorezistor: http://arduinonavody.cz/arduino-s-fotorezistorem-svetelny-senzor/
