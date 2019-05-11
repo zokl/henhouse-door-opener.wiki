@@ -80,10 +80,10 @@ Podmínka zastavení :
 
 # Seznam součástek a komponent
 
-* 1 x https://arduino-shop.cz/arduino/1164-arduino-nano-v30-atmega328-16m-5v-ch340g-zakladni-deska.html nebo https://arduino-shop.cz/arduino/1381-arduino-pro-mini-new-atmega328-5v-14-pin-1472415090.html
+* 1 x https://arduino-shop.cz/arduino/1164-arduino-nano-v30-atmega328-16m-5v-ch340g-zakladni-deska.html
 * 2 x https://arduino-shop.cz/arduino-vystupni-periferie/834-arduino-rele-2-kanaly-1500636006.html
 * 6 x odpor 10k (5%)
-* 1 x fotoodpor (z původní kontrukce)
+* 1 x fotoodpor
 * 2 x tlačítko (NAHORU, DOLU)
 * 1 x přepínač (AUTO/MAN)
 * 1 x LED
@@ -91,7 +91,7 @@ Podmínka zastavení :
 
 * 1 x solární panel 10W
 * 1 x regulátor nabíjení https://www.conrad.cz/solarni-regulator-nabijeni-ivt-12-v-4-a.k113344
-* 1 x baterie 12V/10Ah (mám nějaké volné ...)
+* 1 x baterie 12V/10Ah
 * 1 x https://www.gme.cz/elektricky-motorek-s-prevodovkou-gm25-370chv-286-r
 
 # Blokové schéma navrženého systému
