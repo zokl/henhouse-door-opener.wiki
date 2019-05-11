@@ -96,8 +96,8 @@ Podmínka zastavení :
 
 # Blokové schéma navrženého systému
 
-<img src="https://github.com/zokl/birdscarer/blob/master/hardware/IMG_7974.jpg" width="50%">
-<img src="https://github.com/zokl/birdscarer/blob/master/hardware/IMG_8007.JPG.jpeg" width="50%">
+<img src="https://github.com/zokl/henhouse-door-opener/blob/master/Documentation/kurnik_schema.jpg" width="50%">
+<img src="https://github.com/zokl/henhouse-door-opener/blob/master/Documentation/kurnik_mcu_vyvody.jpg" width="50%">
 
 # Užitečné odkazy
 
