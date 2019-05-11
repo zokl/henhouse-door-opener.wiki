@@ -75,7 +75,7 @@ Podmínka zastavení:
 Podmínka zastavení :
 * Sepnutí spínače *DOJEZD2* - **log. 1**
 * Sepnutí spínače *DOJEZD1* - **log. 1**
-* Pokud je motor v chodu více jak **10 s** nebo na definovanou jinou dobu
+* Pokud je motor v chodu více jak **30 s** nebo na definovanou jinou dobu
 * V režimu "MANUAL" zmáčknutí tlačítka **DOLU**
 
 # Seznam součástek a komponent
