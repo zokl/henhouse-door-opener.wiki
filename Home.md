@@ -96,9 +96,8 @@ Podmínka zastavení :
 
 # Blokové schéma navrženého systému
 
-!IMG_7974.jpg!
-
-!IMG_8007.JPG.jpeg!
+<img src="https://github.com/zokl/birdscarer/blob/master/hardware/IMG_7974.jpg" width="50%">
+<img src="https://github.com/zokl/birdscarer/blob/master/hardware/IMG_8007.JPG.jpeg" width="50%">
 
 # Užitečné odkazy
 
