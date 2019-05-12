@@ -101,7 +101,15 @@ Podmínka zastavení :
 
 # Ukázka fyzického provedení
 
-TODO
+<img src="https://github.com/zokl/henhouse-door-opener/blob/master/Documentation/Arduino%20-%20control%20unit.jpeg" width="80%">
+
+<img src="https://github.com/zokl/henhouse-door-opener/blob/master/Documentation/Control%20box%20-%20inside.jpeg" width="80%">
+
+<img src="https://github.com/zokl/henhouse-door-opener/blob/master/Documentation/Control%20box%20-%20outside.jpeg" width="80%">
+
+<img src="https://github.com/zokl/henhouse-door-opener/blob/master/Documentation/Control%20box%20with%20door%20-%20outside.jpeg" width="80%">
+
+<img src="https://github.com/zokl/henhouse-door-opener/blob/master/Documentation/Winch%20-%20detail.jpeg" width="80%">
 
 # Užitečné odkazy
 
