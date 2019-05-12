@@ -105,11 +105,12 @@ Podmínka zastavení :
 
 <img src="https://github.com/zokl/henhouse-door-opener/blob/master/Documentation/Control%20box%20-%20inside.jpeg" width="80%">
 
+<img src="https://github.com/zokl/henhouse-door-opener/blob/master/Documentation/Winch%20-%20detail.jpeg" width="80%">
+
 <img src="https://github.com/zokl/henhouse-door-opener/blob/master/Documentation/Control%20box%20-%20outside.jpeg" width="80%">
 
 <img src="https://github.com/zokl/henhouse-door-opener/blob/master/Documentation/Control%20box%20with%20door%20-%20outside.jpeg" width="80%">
 
-<img src="https://github.com/zokl/henhouse-door-opener/blob/master/Documentation/Winch%20-%20detail.jpeg" width="80%">
 
 # Užitečné odkazy
 
